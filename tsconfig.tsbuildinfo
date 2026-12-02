@@ -1,0 +1,1 @@
+{"root":["./src/app.tsx","./src/main.tsx","./src/types.ts","./src/components/courseselector.tsx","./src/components/swipedeck.tsx","./src/data/ara101u.ts","./src/data/courses.ts","./src/data/ilh201u.ts","./src/data/ilh205u.ts","./src/data/ilh207u.ts","./src/data/tar201u.ts","./src/data/tur201u.ts","./src/utils/deck.ts","./src/utils/speech.ts"],"version":"5.9.3"}
