@@ -3,3 +3,4 @@ dist
 .npm-cache
 .vercel
 .DS_Store
+*.tsbuildinfo
